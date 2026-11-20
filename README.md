@@ -1,7 +1,7 @@
 # Politique de confidentialité — Wapiotopia
 
 Cette page est publiée par GitHub Pages et sert de **politique de confidentialité
-officielle** de l'application Wapiotopia (Jasspym, `com.jasspym.wapiotopiagame`).
+officielle** de l'application Wapiotopia (Jasspym Studio LLC, `com.jasspym.wapiotopiagame`).
 
 **Adresse : https://jasspym.github.io/wapiotopia-legal/**
 
@@ -9,7 +9,7 @@ Son adresse est déclarée à l'App Store d'Apple et à Google Play. **Elle ne d
 pas changer** : les deux magasins la vérifient, et un lien mort est un motif de
 rejet. Elle a été déplacée le 2026-09-10 depuis un autre compte, avant toute
 déclaration aux magasins, pour rejoindre l'organisation `jasspym` — celle du
-compte de publication (`contact@jasspym.com`) et du `app-ads.txt` d'AdMob.
+compte de publication (`contact@jasspymstudio.com`) et du `app-ads.txt` d'AdMob.
 
 Le contenu décrit ce que le code fait réellement — il a été écrit en relisant
 `scripts/autoload/progression.gd` (ce qui est enregistré) et
